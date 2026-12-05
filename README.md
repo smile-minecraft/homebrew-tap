@@ -17,3 +17,13 @@ A menu bar system monitor, fan control and cleanup utility for macOS 14 and late
 ```sh
 brew install --cask smile-minecraft/tap/machelper
 ```
+
+## WorkBee
+
+A single-binary ACP / MCP swarm subagent harness for macOS and Linux.
+
+```sh
+brew install smile-minecraft/tap/workbee
+workbee init
+workbee doctor
+```
