@@ -1,6 +1,6 @@
 cask "machelper" do
-  version "0.8.2"
-  sha256 "8411ac2235cfa7508f165cdc2e2c7f127561c5029286ddbdf9bf8b8d54a59533"
+  version "0.9.0"
+  sha256 "ea8423a896780c177879dc13d6c185c37e42c84db75c6c5737e937efd8f71040"
 
   url "https://github.com/smile-minecraft/MacHelper/releases/download/v#{version}/MacHelper-#{version}.dmg"
   name "MacHelper"
