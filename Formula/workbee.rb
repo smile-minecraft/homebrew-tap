@@ -1,4 +1,4 @@
-# v0.1.5 published assets: each url/sha256 pair below matches the GitHub Release
+# v0.1.6 published assets: each url/sha256 pair below matches the GitHub Release
 # tarball `workbee-<target>.tar.xz` and its `.sha256` companion (also identical to
 # the cargo-dist `workbee.rb` attached to that release). Re-verify with
 # `shasum -a 256 workbee-<target>.tar.xz` before any tap update.
@@ -9,23 +9,23 @@ class Workbee < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.1.5/workbee-aarch64-apple-darwin.tar.xz"
-      sha256 "83ec09954a1f59736e3d9e11a95bfe9c6009bd4330788060aa471c9bd5d8c9c5"
+      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.1.6/workbee-aarch64-apple-darwin.tar.xz"
+      sha256 "fadf743b7afb3b5eb71b5fba24db352238e2ba3fe686ca2f73d1ef2d2dc98648"
     end
     on_intel do
-      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.1.5/workbee-x86_64-apple-darwin.tar.xz"
-      sha256 "845bedecc06d776cb6cfda3ec53fbea24af4b4a4cea33ead3c026f9281238953"
+      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.1.6/workbee-x86_64-apple-darwin.tar.xz"
+      sha256 "6f047b5930508daa52ea823b282c935b26867e8a0aba5edc107ab612b5063481"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.1.5/workbee-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "efe1dcc1b3a2fdc5fad69be7f1ca59d213a3f165c1dc0acf5e35646d7e25553c"
+      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.1.6/workbee-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0aee4677e15018816f235ea3b209ead9b74298f50a67d5586baa745b61f8992a"
     end
     on_intel do
-      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.1.5/workbee-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e63ed808f11b171d39cb4a343d921ed3b3e70af910c1c336c8e8dce162be8510"
+      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.1.6/workbee-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5837c96ea2195c9af54131fed00468a9a358eb2b0b208a4a5478ec29cd55cc73"
     end
   end
 
