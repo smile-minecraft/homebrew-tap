@@ -1,25 +1,25 @@
 class Workbee < Formula
   desc "Single-binary CLI entrypoint for WorkBee (ACP stdio, Orchestrator MCP, Broker, init/doctor/gc)"
   homepage "https://github.com/smile-minecraft/WorkBee#readme"
-  version "0.5.0"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.5.0/workbee-aarch64-apple-darwin.tar.gz"
-      sha256 "6ebaf1ba63a502f21b4b1c8f75496830c22888577055af2f1b9845288b0855fe"
+      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.6.0/workbee-aarch64-apple-darwin.tar.gz"
+      sha256 "0e0a9124d755d12d6af361b496b86d4e2aca996a086b3f97487e74dbb7974bf9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.5.0/workbee-x86_64-apple-darwin.tar.gz"
-      sha256 "ac51cbf3a9145649d79cdaae0ecdad2945fa4dede8ab2244d328b16b80b14321"
+      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.6.0/workbee-x86_64-apple-darwin.tar.gz"
+      sha256 "663d1aea438ef97086863b5823ceb22f4e5efc277aa4ec3c732b1eedebaefafa"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.5.0/workbee-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "97710b4750f5d0e39c999bcc4bafdb5851396670cfa7c56c6823fd3c5ff98f15"
+      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.6.0/workbee-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5a3978b7703a9763c8fffc1804e4581b00dbc1e04273aae52fda8e98c9b213cd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.5.0/workbee-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "aeaa803ff679d051fa0cfd308988794ac75d2236eea01a51e895d7fc049040d1"
+      url "https://github.com/smile-minecraft/WorkBee/releases/download/v0.6.0/workbee-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bab4b3f7e1d39bca61c7863e799dbb4ad909f5c65d510ac28269feabfbcbcb56"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
