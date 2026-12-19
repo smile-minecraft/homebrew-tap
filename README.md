@@ -27,3 +27,11 @@ brew install smile-minecraft/tap/workbee
 workbee init
 workbee doctor
 ```
+
+## HoneyComb
+
+A pure-Go, local-first multi-agent workbench (`HoneyComb Studio.app`) with `honeycombd`, `hc`, and `hivework` for Apple Silicon Macs (macOS 14+).
+
+```sh
+brew install --cask smile-minecraft/tap/honeycomb
+```
