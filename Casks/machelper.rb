@@ -1,6 +1,6 @@
 cask "machelper" do
-  version "0.9.2"
-  sha256 "1bda76223abb215f289afa931c989ec14967e3b36f08eb0f2abbb5844ed8861e"
+  version "0.9.3"
+  sha256 "8f7e9fe246512f96f8f411ecb152c2b116f0fa3010584bad64993e4f545c9fab"
 
   url "https://github.com/smile-minecraft/MacHelper/releases/download/v#{version}/MacHelper-#{version}.dmg"
   name "MacHelper"
@@ -18,12 +18,13 @@ cask "machelper" do
             ],
             quit:      "com.machelper.MacHelper"
 
-  zap trash: [
-    "~/Library/Application Support/MacHelper",
-    "~/Library/Caches/com.machelper.MacHelper",
-    "~/Library/HTTPStorages/com.machelper.MacHelper",
-    "~/Library/Logs/MacHelper",
-    "~/Library/Preferences/com.machelper.MacHelper.plist",
-    "~/Library/Saved Application State/com.machelper.MacHelper.savedState",
-  ]
+  zap delete: "/Library/Application Support/MacHelper",
+      trash:  [
+        "~/Library/Application Support/MacHelper",
+        "~/Library/Caches/com.machelper.MacHelper",
+        "~/Library/HTTPStorages/com.machelper.MacHelper",
+        "~/Library/Logs/MacHelper",
+        "~/Library/Preferences/com.machelper.MacHelper.plist",
+        "~/Library/Saved Application State/com.machelper.MacHelper.savedState",
+      ]
 end
