@@ -1,6 +1,6 @@
 cask "honeycomb" do
-  version "0.2.0"
-  sha256 "456ea19b52b6fc2b9abc34153a7f42891f608b4da2fa72c57e46ee415f664fe2"
+  version "0.3.0"
+  sha256 "424465035d8849a639adf0e6f7ccf5fb5a7c7b5389000d62a9f824ab85fb5af9"
 
   url "https://github.com/smile-minecraft/HoneyComb/releases/download/v#{version}/HoneyComb_Studio_#{version}_darwin_arm64.dmg"
   name "HoneyComb Studio"
